@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import heroBg from "@/assets/hero-bg.jpg";
 import myroIcon from "@/assets/myro-icon.png";
 
@@ -111,6 +112,20 @@ const Index = () => {
             🇮🇳 Among the best consumer apps in India
           </span>
         </motion.div>
+
+        {/* Footer links */}
+        <motion.nav
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.8, delay: 1.1 }}
+          className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-muted-foreground/70"
+        >
+          <Link to="/about" className="transition-colors hover:text-foreground">About</Link>
+          <Link to="/contact" className="transition-colors hover:text-foreground">Contact</Link>
+          <Link to="/privacy-policy" className="transition-colors hover:text-foreground">Privacy Policy</Link>
+          <Link to="/terms-and-conditions" className="transition-colors hover:text-foreground">Terms &amp; Conditions</Link>
+          <Link to="/refund-policy" className="transition-colors hover:text-foreground">Refund Policy</Link>
+        </motion.nav>
       </div>
     </div>
   );
